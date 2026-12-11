@@ -1,0 +1,109 @@
+<!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="Portfolio académique en finance d'entreprise, analyse financière et comptabilité."><title>Adam Lougani | Portfolio Finance</title><meta name="claude:search" content="Academic finance portfolio website for a business school student, in French. Visitors see an animated thank-you intro, then browse case studies, bachelor projects, a thesis summary and skills. Styled as a navy and gold personal CV site."><style>
+:root{--navy:#10263b;--ink:#172e42;--muted:#526474;--gold:#b9955d;--paper:#f5f6f8;--line:#dce2e7}*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font:16px/1.65 system-ui,-apple-system,Segoe UI,sans-serif;color:var(--ink);background:var(--paper)}a{color:inherit}header{background:var(--navy);color:white;padding:28px max(6vw,24px) 65px}nav{max-width:1120px;margin:auto;display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap}nav a{text-decoration:none;font-size:13px;color:#dbe4ec}nav div{display:flex;gap:22px;flex-wrap:wrap}.monogram{border:1px solid #b9955d;padding:8px 12px;letter-spacing:3px;color:#e4c695;font-weight:600}.hero{max-width:1120px;margin:65px auto 0}.eyebrow{font-size:11px;letter-spacing:2.6px;text-transform:uppercase;font-weight:700;color:#9a7541}.hero .eyebrow{color:#e4c695}h1{font:500 clamp(42px,7vw,78px)/1.08 Georgia,serif;margin:15px 0 12px;letter-spacing:-2px}.hero h2{font-size:clamp(17px,3vw,24px);font-weight:400;color:#dce5ed;margin:0 0 18px}.hero p{max-width:720px;color:#bdcbd8;margin-bottom:28px}.hero a.cta{display:inline-block;background:#e4c695;color:#10263b;text-decoration:none;padding:11px 20px;font-size:14px;font-weight:650;border-radius:4px}main{max-width:1120px;margin:auto;padding:0 24px 60px}.timeline{display:grid;grid-template-columns:1fr 1fr;background:white;border:1px solid var(--line);border-radius:8px;margin-top:-26px;position:relative;box-shadow:0 8px 25px #10263b0a}.timeline>div{padding:24px 28px}.timeline>div+div{border-left:1px solid var(--line)}.timeline strong{display:block;font-size:18px}.timeline small{color:var(--muted)}section{padding-top:62px;scroll-margin-top:12px}h2.section-title{font:500 clamp(28px,4vw,40px)/1.2 Georgia,serif;margin:8px 0 14px;letter-spacing:-.7px}.intro{max-width:850px;color:var(--muted);margin:0 0 24px}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.card{background:white;border:1px solid var(--line);border-radius:8px;padding:24px;transition:transform .2s,box-shadow .2s}.card:hover{transform:translateY(-3px);box-shadow:0 8px 24px #10263b10}.num{font-size:12px;font-weight:700;color:#98723c;letter-spacing:1px}.card h3{font-size:18px;line-height:1.35;margin:12px 0 9px}.card p{font-size:14px;color:var(--muted);margin:0}.research{background:var(--navy);color:white;border-radius:8px;padding:32px;display:grid;grid-template-columns:1.5fr 1fr;gap:30px}.research h3{font:500 29px/1.2 Georgia,serif;margin:12px 0}.research p{color:#c7d4df}.research .eyebrow{color:#e4c695}.research aside{border-left:1px solid #ffffff30;padding-left:28px}.research aside p{font-size:14px}.tags{display:flex;flex-wrap:wrap;gap:10px}.tag{background:white;border:1px solid var(--line);border-radius:4px;padding:8px 13px;font-size:14px}footer{border-top:1px solid var(--line);padding:26px 24px;color:var(--muted);font-size:13px;max-width:1120px;margin:auto;display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}button{font:inherit;background:none;border:1px solid var(--line);border-radius:4px;padding:6px 12px;cursor:pointer;color:var(--ink)}@media(max-width:800px){.grid{grid-template-columns:repeat(2,1fr)}.research{grid-template-columns:1fr}.research aside{border-left:0;border-top:1px solid #ffffff30;padding:15px 0 0}}@media(max-width:520px){.grid,.timeline{grid-template-columns:1fr}.timeline>div+div{border-left:0;border-top:1px solid var(--line)}nav div{gap:12px}.hero{margin-top:42px}section{padding-top:42px}}@media print{body{background:white;font-size:11px}header{padding:20px;color:#10263b;background:white}.hero{margin:15px 0}.hero p,.hero h2,.hero .eyebrow{color:#10263b}h1{font-size:36px}nav,.cta,button{display:none!important}.timeline{margin:0;box-shadow:none}.grid{grid-template-columns:repeat(3,1fr)}.card{padding:12px;break-inside:avoid}.card p{font-size:11px}section{padding-top:22px}.research{background:white;color:#10263b;border:1px solid #aaa;padding:15px;break-inside:avoid}.research p,.research .eyebrow{color:#10263b}main{padding-bottom:15px}}
+/* ===== Animations ===== */
+.splash{display:none}
+.intro-on .splash{display:block;position:fixed;inset:0;z-index:9999}
+.intro-on body{overflow:hidden}
+.intro-half{position:absolute;left:0;right:0;height:50.2%;background:var(--navy);transition:transform .9s cubic-bezier(.77,0,.18,1)}
+.intro-half.top{top:0}.intro-half.bottom{bottom:0}
+.splash.out .intro-half.top{transform:translateY(-101%)}
+.splash.out .intro-half.bottom{transform:translateY(101%)}
+.intro-content{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:24px;color:white;transition:opacity .45s,transform .45s}
+.splash.leaving .intro-content{opacity:0;visibility:hidden;transform:scale(.97);transition:opacity .4s,transform .4s,visibility 0s .4s}.intro-on header .monogram,.intro-on header nav a{will-change:auto}
+.splash .monogram{opacity:0;animation:monoIn .9s .2s cubic-bezier(.2,.8,.2,1) forwards}
+@keyframes monoIn{from{opacity:0;letter-spacing:14px;transform:scale(.92)}to{opacity:1;letter-spacing:3px;transform:none}}
+.intro-text{font:500 clamp(30px,6.5vw,64px)/1.15 Georgia,serif;letter-spacing:-1.2px;margin:30px 0 0}
+.intro-text .line{display:block;overflow:hidden;padding-bottom:.08em}
+.intro-text .line+.line{font-size:.62em;color:#c7d4df;letter-spacing:-.4px;margin-top:6px}
+.intro-text .w{display:inline-block;transform:translateY(110%);opacity:0;animation:wordUp .8s cubic-bezier(.2,.8,.2,1) forwards;animation-delay:calc(.9s + var(--i)*.14s)}
+@keyframes wordUp{to{transform:none;opacity:1}}
+.intro-rule{height:1px;width:0;background:#e4c695;margin-top:26px;animation:rule 1s 1.9s cubic-bezier(.6,0,.2,1) forwards}
+@keyframes rule{to{width:min(220px,50vw)}}
+.intro-skip{position:absolute;bottom:26px;left:0;right:0;text-align:center;font-size:12px;color:#8fa3b5;letter-spacing:.5px;opacity:0;animation:fade .6s 1.2s forwards}
+@keyframes fade{to{opacity:1}}
+
+/* click: ripple */
+.cta,button,.card,.tag,nav a{position:relative;overflow:hidden;-webkit-tap-highlight-color:transparent}
+.ripple{position:absolute;border-radius:50%;pointer-events:none;background:#b9955d55;transform:scale(0);animation:ripple .7s ease-out forwards}
+.cta .ripple{background:#10263b33}
+@keyframes ripple{to{transform:scale(1);opacity:0}}
+
+/* click: buttons */
+.cta{transition:transform .15s,box-shadow .25s}
+.cta:hover{box-shadow:0 6px 18px #e4c69540}
+.cta:active,button:active{transform:scale(.96)}
+.cta.go{animation:ctaGo .6s ease}
+@keyframes ctaGo{40%{transform:translateY(5px)}70%{transform:translateY(-2px)}}
+button{transition:transform .15s,border-color .25s,background .25s}
+button:hover{border-color:var(--gold)}
+button.done{animation:btnDone .6s ease}
+@keyframes btnDone{0%{background:#b9955d33}100%{background:none}}
+
+/* click: nav */
+nav div a{padding:4px 0}
+nav div a::after{content:"";position:absolute;left:0;bottom:0;height:1px;width:100%;background:#e4c695;transform:scaleX(0);transform-origin:left;transition:transform .35s}
+nav div a:hover::after,nav div a.clicked::after{transform:scaleX(1)}
+h2.section-title{position:relative;width:fit-content;max-width:100%}
+h2.section-title::after{content:"";position:absolute;left:0;bottom:-6px;height:2px;width:0;background:var(--gold)}
+h2.section-title.flash::after{animation:underline 1.4s cubic-bezier(.6,0,.2,1)}
+@keyframes underline{0%{width:0;opacity:1}50%{width:100%;opacity:1}100%{width:100%;opacity:0}}
+
+/* click: cards and tags */
+.card{cursor:pointer}
+.card.pop{animation:cardPop .6s cubic-bezier(.2,.8,.2,1)}
+@keyframes cardPop{0%{transform:scale(1)}30%{transform:scale(.97);border-color:var(--gold)}60%{transform:scale(1.02);box-shadow:0 0 0 4px #b9955d33,0 12px 28px #10263b18;border-color:var(--gold)}100%{transform:scale(1)}}
+.tag{cursor:pointer;transition:background .25s,color .25s,border-color .25s}
+.tag.pop{animation:tagPop .5s cubic-bezier(.2,.8,.2,1)}
+@keyframes tagPop{0%{transform:scale(1)}40%{transform:scale(1.12) rotate(-2deg);background:var(--navy);color:#e4c695;border-color:var(--navy)}100%{transform:scale(1)}}
+
+:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+@media(prefers-reduced-motion:reduce){.intro-on .splash{display:none}.intro-on body{overflow:auto}*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}
+@media print{.splash{display:none!important}}
+</style><script>try{if(!matchMedia("(prefers-reduced-motion: reduce)").matches)document.documentElement.classList.add("intro-on")}catch(e){}</script></head><body><div class="splash" id="splash" role="dialog" aria-label="Adam vous remercie pour votre temps"><div class="intro-half top"></div><div class="intro-half bottom"></div><div class="intro-content"><span class="monogram">AL</span><p class="intro-text"><span class="line"><span class="w" style="--i:0">Adam</span> <span class="w" style="--i:1">thanks</span> <span class="w" style="--i:2">you</span></span><span class="line"><span class="w" style="--i:3">for</span> <span class="w" style="--i:4">your</span> <span class="w" style="--i:5">time</span></span></p><div class="intro-rule"></div></div><div class="intro-skip">Click anywhere to skip</div></div><header><nav><span class="monogram">AL</span><div><a href="#cpge">Études de cas</a><a href="#bachelor">Projets Bachelor</a><a href="#memoire">Mémoire</a><a href="#competences">Compétences</a></div></nav><div class="hero"><div class="eyebrow">Portfolio académique · Finance</div><h1>Adam Lougani</h1><h2>Finance d’entreprise · Analyse financière · Comptabilité</h2><p>Étudiant en troisième année de Bachelor Finance, Comptabilité et Audit, issu de classes préparatoires ECT. Ce portfolio présente une sélection de travaux académiques illustrant mon intérêt pour l’analyse des entreprises et la prise de décision financière.</p><a class="cta" href="#cpge">Découvrir mes travaux ↓</a></div></header><main><div class="timeline"><div><div class="eyebrow">2024 — 2026</div><strong>Classes préparatoires ECT</strong><small>Centre Mohamed Reda Slaoui</small></div><div><div class="eyebrow">2026 — 2027</div><strong>EDC Paris Business School</strong><small>Bachelor 3 · Finance, Comptabilité et Audit</small></div></div><section id="cpge"><div class="eyebrow">01 / Fondamentaux et applications</div><h2 class="section-title">Études de cas en classes préparatoires</h2><p class="intro">Au cours de deux années de CPGE ECT, j’ai travaillé sur de nombreuses études de cas portant sur des entreprises et leurs problématiques financières, économiques, stratégiques et managériales. Les domaines présentés ci-dessous ne constituent qu’un aperçu non exhaustif de l’ensemble des travaux réalisés durant cette formation.</p><div class="grid">
+<article class="card"><span class="num">01</span><h3>Diagnostic financier</h3><p>Analyse des états financiers, de la rentabilité, de la solvabilité et des équilibres financiers.</p></article><article class="card"><span class="num">02</span><h3>Choix d’investissement</h3><p>Évaluation de la pertinence et de la rentabilité des projets d’investissement et comparaison des alternatives.</p></article><article class="card"><span class="num">03</span><h3>Choix de financement</h3><p>Comparaison des modes de financement et étude de leurs implications pour la structure financière de l’entreprise.</p></article><article class="card"><span class="num">04</span><h3>Analyse des coûts</h3><p>Étude des coûts, des marges et des facteurs influençant la rentabilité opérationnelle.</p></article><article class="card"><span class="num">05</span><h3>Analyse de l’environnement</h3><p>Étude des facteurs économiques, sectoriels et concurrentiels influençant l’activité des entreprises.</p></article><article class="card"><span class="num">06</span><h3>Diagnostic stratégique</h3><p>Analyse des problématiques de gestion, du positionnement et des décisions de l’entreprise.</p></article></div></section><section id="bachelor"><div class="eyebrow">02 / Approfondissement</div><h2 class="section-title">Projets académiques en Bachelor</h2><p class="intro">Une sélection de travaux abordant les marchés financiers, l’exploitation des données et la comptabilité internationale.</p><div class="grid"><article class="card"><span class="num">MARCHÉS FINANCIERS</span><h3>Analyse boursière du CAC 40</h3><p>Étude comparative des entreprises cotées et de leurs performances boursières.</p></article><article class="card"><span class="num">DATA & REPORTING</span><h3>Tableaux de bord Power BI</h3><p>Visualisation et analyse d’indicateurs macroéconomiques : PIB, inflation, chômage, dette publique et investissement.</p></article><article class="card"><span class="num">COMPTABILITÉ INTERNATIONALE</span><h3>Normes IFRS</h3><p>Étude et mise en application des normes comptables internationales IFRS, de leurs principes et de leurs implications sur les états financiers.</p></article></div></section><section id="memoire"><div class="eyebrow">03 / Recherche académique</div><h2 class="section-title">Mémoire de fin d’études</h2><div class="research"><div><div class="eyebrow">En cours · 2026–2027</div><h3>Valorisation d’une entreprise cotée</h3><p>Étude des méthodes de valorisation par actualisation des flux de trésorerie (DCF) et multiples comparables, avec une attention particulière portée aux hypothèses de valorisation.</p></div><aside><div class="eyebrow">Axes de recherche prévus</div><p>Revue de littérature financière</p><p>Entretiens avec des professionnels</p><p>Étude de cas à partir de données publiques</p></aside></div></section><section id="competences"><div class="eyebrow">04 / Domaines de compétences</div><h2 class="section-title">Compétences mobilisées</h2><div class="tags"><span class="tag">Analyse financière</span><span class="tag">Finance d’entreprise</span><span class="tag">Analyse des coûts</span><span class="tag">Décisions d’investissement</span><span class="tag">Structure de financement</span><span class="tag">Diagnostic stratégique</span><span class="tag">Comptabilité financière</span><span class="tag">Normes IFRS</span><span class="tag">Excel</span><span class="tag">Power BI</span></div></section></main><footer><span>Adam Lougani · Portfolio académique · 2026</span></footer><script>
+(function(){
+var reduce=matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+/* Intro */
+var intro=document.getElementById("splash"),root=document.documentElement,closed=false;
+function closeIntro(){
+  if(closed||!intro)return;closed=true;
+  intro.classList.add("leaving");
+  setTimeout(function(){intro.classList.add("out")},520);
+  setTimeout(function(){root.classList.remove("intro-on");intro.remove()},1600);
+}
+if(intro&&root.classList.contains("intro-on")){
+  setTimeout(closeIntro,3600);
+  intro.addEventListener("click",closeIntro);
+  document.addEventListener("keydown",function(e){if(e.key==="Escape"||e.key==="Enter"||e.key===" ")closeIntro()});
+}
+
+/* Ripple */
+function ripple(el,e){
+  var r=el.getBoundingClientRect(),d=Math.max(r.width,r.height)*2.2,s=document.createElement("span");
+  var x=(e.clientX||r.left+r.width/2)-r.left-d/2,y=(e.clientY||r.top+r.height/2)-r.top-d/2;
+  s.className="ripple";s.style.cssText="width:"+d+"px;height:"+d+"px;left:"+x+"px;top:"+y+"px";
+  el.appendChild(s);s.addEventListener("animationend",function(){s.remove()});
+}
+function once(el,cls,ms){el.classList.remove(cls);void el.offsetWidth;el.classList.add(cls);setTimeout(function(){el.classList.remove(cls)},ms)}
+
+document.addEventListener("click",function(e){
+  if(reduce)return;
+  var t=e.target.closest(".cta,button,.card,.tag,nav a");
+  if(!t)return;
+  if(t.matches(".card,.cta,button"))ripple(t,e);
+  if(t.matches(".card"))once(t,"pop",650);
+  if(t.matches(".tag"))once(t,"pop",550);
+  if(t.matches(".cta"))once(t,"go",650);
+  if(t.matches("button"))once(t,"done",650);
+  if(t.matches("nav a,.cta")){
+    var id=(t.getAttribute("href")||"").slice(1),sec=id&&document.getElementById(id);
+    if(t.matches("nav a"))once(t,"clicked",900);
+    if(sec){var h=sec.querySelector(".section-title");if(h)setTimeout(function(){once(h,"flash",1500)},450)}
+  }
+});
+
+/* Print button: let the animation play first */
+
+})();
+</script></body></html>
